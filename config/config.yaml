@@ -1,0 +1,12 @@
+application:
+  name: chatbot
+
+
+llm:
+  api_key: "OPENAI_API_KEY"
+  provider: openai
+  model: gpt-5.4-mini
+
+threshold:
+  MAX_RECENT_MESSAGE: 4
+  SUMMARY_TRIGGER: 6

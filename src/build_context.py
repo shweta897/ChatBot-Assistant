@@ -1,4 +1,3 @@
-
 system_message="""You are a helpful assistant.
 Answer user queries briefly and politely in no more than 50 words"""
 

@@ -1,7 +1,6 @@
 application:
   name: chatbot
 
-
 llm:
   api_key: "OPENAI_API_KEY"
   provider: openai

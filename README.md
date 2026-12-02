@@ -112,4 +112,3 @@ CURRENT AI RESPONSE: Hello! How can I help you?
 ## Limitations
 - Memory is not persistent across application restarts.
 - There is no database or external memory store.
-
